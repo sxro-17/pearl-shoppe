@@ -1,0 +1,305 @@
+/* GENERAL */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Georgia, serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background-color:#111;
+    color:white;
+}
+
+/* HEADER */
+
+.header{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:#3b0a16;
+    padding:15px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:1000;
+}
+
+.logo h1{
+    color:#e8d4b0;
+}
+
+.nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+.nav a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+.nav a:hover{
+    color:#e8d4b0;
+}
+
+.mode-btn{
+    padding:10px 15px;
+    border:none;
+    background:#e8d4b0;
+    color:#3b0a16;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* HOME */
+
+.home{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.5),
+    rgba(0,0,0,.5)),
+    url("home-pearl.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:flex-end;
+    justify-content:flex-end;
+    padding:100px;
+}
+
+.home-content{
+    text-align:right;
+    max-width:500px;
+}
+
+.home-content h2{
+    font-size:3rem;
+    color:#ffffff;
+}
+
+.home-content h3{
+    color:#e8d4b0;
+    margin-top:10px;
+}
+
+#greeting{
+    margin-top:10px;
+}
+
+#home-button{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    background:#6d1022;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+#home-button:hover{
+    background:#8d1530;
+}
+
+/* ABOUT */
+
+.about{
+    padding: 100px 10%;
+    background: #181818;
+    text-align: center;
+}
+
+
+.about h2{
+    color:#e8d4b0;
+    margin-bottom:20px;
+}
+
+.about p{
+    line-height:1.8;
+    margin-bottom:15px;
+}
+
+/* PRODUCTS */
+
+.products{
+    padding:100px 10%;
+    background:#111;
+}
+
+.products h2{
+    text-align:center;
+    color:#e8d4b0;
+    margin-bottom:40px;
+}
+
+.products-content{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.product-item{
+    background:#2a0d17;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    transition:.3s;
+    min-height:500px;
+    display:flex;
+    flex-direction:column;
+}
+
+.product-item:hover{
+    transform:translateY(-8px);
+}
+
+.product-item img{
+    width:100%;
+    height:250px;       /* SAME HEIGHT */
+    object-fit:cover;   /* CROPS IMAGE NICELY */
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+.product-item h3{
+    color:#e8d4b0;
+    margin-bottom:10px;
+}
+
+.product-item p{
+    margin-bottom:10px;
+}
+.about-highlights{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    margin-top:40px;
+}
+
+.highlight-box{
+    background:#2a0d17;
+    padding:25px;
+    border-radius:12px;
+    text-align:center;
+}
+
+.highlight-box h3{
+    color:#e8d4b0;
+    margin-bottom:10px;
+}
+
+.service-item{
+    background:#3b0a16;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.service-item:hover{
+    transform:translateY(-8px);
+    background:#6d1022;
+}
+/* SERVICES */
+
+.services{
+    padding:100px 10%;
+    background:#181818;
+}
+
+.services h2{
+    text-align:center;
+    color:#e8d4b0;
+    margin-bottom:40px;
+}
+
+.services-content{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.service-item{
+    background:#3b0a16;
+    padding:20px;
+    border-radius:12px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.service-item:hover{
+    background:#6d1022;
+    transform:scale(1.05);
+}
+
+.service-item h3{
+    color:#e8d4b0;
+    margin-bottom:10px;
+}
+
+/* CONTACT */
+
+.contact{
+    padding:100px 10%;
+    background:#111;
+}
+
+.contact-content{
+    max-width:600px;
+    margin:auto;
+    background:#2a0d17;
+    padding:30px;
+    border-radius:15px;
+}
+
+.contact h2{
+    color:#e8d4b0;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.contact input,
+.contact textarea{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    margin-top:10px;
+}
+
+.contact button{
+    background:#6d1022;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    cursor:pointer;
+    border-radius:8px;
+}
+
+.contact button:hover{
+    background:#8d1530;
+}
+
+/* FOOTER */
+
+.footer{
+    background:#3b0a16;
+    text-align:center;
+    padding:30px;
+}
+
+.footer h3{
+    color:#e8d4b0;
+    margin-bottom:10px;
+}
+
+.footer p{
+    margin:5px 0;
+}
+
